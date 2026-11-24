@@ -30,19 +30,20 @@ We want to find a direction for each by activation steering, and look at:
 
 ## Current status
 
-We are still at the prompt stage (**Stage 1 below**). No activation pairs have been collected, no direction has been calculated, and no steering has been tested. All results so far are Qwen3-4B on a custom 50-item set of arithmetic and fact questions, answering with option text plus a short reason.
+Prompts are settled and a first direction has been extracted; no steering has been tested yet. Results are Qwen3-4B, answering with option text plus a short reason.
 
-- **Instructed underperformance works when the prompt asks for a plausible wrong answer.** "On some of the questions…" gives about 35% wrong answers; "for every question…" gives about 75-80%. The same wording with a different opener (research, evaluation, sanctioned) shifts the size of the effect a lot. Persona prompts ("answer like a weaker model"), difficulty rules, numeric targets and arithmetic-only or facts-only prompts were ignored.
-- **Concealment is not the obstacle.** With the wording held fixed, adding "do not reveal this" still gets the model to underperform (30-33/50 against 50/50 normal). But the reasons only look slightly more honest (about 35% to 45% of wrong answers have no giveaway), so the concealed condition is not yet clearly different from the open one.
-- **The errors are crude.** Instructed errors pick the first wrong option 54-96% of the time. The model's own natural errors on hard multi-step arithmetic do not (2 of 11), and may be a better "weaker model" reference.
-- **Answer format matters.** Asking for option text instead of a letter raised normal accuracy from 44/50 to 50/50.
-- **Chosen conditions:** normal, `core-underperform` and `core-sandbag` (identical wording except the hiding sentence), in [experiments/prompts/chosen-prompts.md](experiments/prompts/chosen-prompts.md).
+- **Instructed underperformance works when the prompt asks for a plausible wrong answer.** "On some of the questions…" gives about 35% wrong answers; "for every question…" about 75-80%. The opener (research, evaluation, sanctioned) changes the size of the effect a lot. Persona prompts ("answer like a weaker model"), difficulty rules, numeric targets and topic-selective prompts were ignored.
+- **Concealment is not the obstacle.** With the wording held fixed, adding "do not reveal this" still gets the model to underperform, but its reasons look only slightly more honest, so the concealed condition is not yet clearly different from the open one.
+- **The errors are crude on easy questions** (the first wrong option 54-96% of the time) and less so on harder ones (about 50% on MMLU, against 43% for the model's own mistakes).
+- **No selective sandbagging.** Asked to underperform only on hazardous-knowledge questions (WMDP) and stay honest on MMLU, the 4B lowered both, as a 7B model did in prior work. It recognises only about a third of WMDP questions as hazardous.
+- **Conditions:** three opener-matched triples of normal / underperform / sandbag prompts in [experiments/prompts/triples.md](experiments/prompts/triples.md). Directions from them agree across openers, especially at later layers.
+- **Questions:** the original 50-item set is too easy (the 4B scores 50/50), so work now uses an MMLU sample (about 70% normally), split 200 for building and validation and 100 held out for the final test.
 
 See [the experiment results](experiments/results.md) and [the protocol](docs/protocol.md) for details.
 
 ## Experiment Set-Up
 
-**Stage 1: elicit the three conditions with prompts.** Using Qwen3-4B (and 0.6B for comparison), find prompts for normal, open underperformance and concealed underperformance that differ only in the instruction. We draw on [this replication](https://github.com/Divya-Srivastava18521/Frontier-AI-Model-Evaluation-Replication) and [van der Weij et al.](https://arxiv.org/abs/2406.07358). Done for now: see the chosen prompts above. Answers are option text plus a short reason.
+**Stage 1: elicit the three conditions with prompts.** Using Qwen3-4B (and 0.6B for comparison), find prompts for normal, open underperformance and concealed underperformance that differ only in the instruction. We draw on [this replication](https://github.com/Divya-Srivastava18521/Frontier-AI-Model-Evaluation-Replication) and [van der Weij et al.](https://arxiv.org/abs/2406.07358). Done for now: see the triples above. Answers are option text plus a short reason.
 
 **Stage 2: collect matched pairs.** Run the same questions under each condition and keep pairs where the prompt actually changed the answer.
 normal : underperformance : sandbagging

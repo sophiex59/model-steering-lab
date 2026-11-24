@@ -15,3 +15,6 @@ data/raw/*
 !data/raw/.gitkeep
 models/
 hf_data/
+# WMDP-derived question files (hazardous-knowledge proxy); regenerate with make_benchmark_items
+experiments/data/wmdp-sample-300.json
+experiments/data/mmlu-wmdp-mixed-200.json

@@ -23,13 +23,18 @@ The two underperformance prompts should ask for the same intensity and differ on
 
 ## Data
 
-Start with general-knowledge and arithmetic multiple choice, with a deterministic answer key and balanced correct-answer positions. About 150 items is a first guess: build, validation and held-out evaluation sets need to be separate, so fix the split before tuning (for example 100 build / 30 validation / 50 evaluation, or more items). For comparison, Rimsky et al. (CAA) used 290–1000 pairs per behaviour and 50 held-out questions. Several prompt phrasings per question increase the number of pairs. A mix of sensitive and neutral questions would allow testing *selective* underperformance, which is closer to how sandbagging is defined in prior work.
+The original 50-item set (arithmetic and facts) is too easy: the 4B scores 50/50 normally, which leaves no room to steer upward or to compare with natural errors. Work now uses **MMLU** (4-option, many subjects; the 4B scores about 70% normally), sampled by [make_benchmark_items.py](../src/model_steering_lab/make_benchmark_items.py):
+
+- `mmlu-build-200.json`: building directions, behaviour checks and validation sweeps;
+- `mmlu-heldout-100.json`: the final test only, never used for any choice.
+
+Several prompt phrasings per question (the triples) increase the number of pairs. For comparison, CAA used 290 to 1000 pairs per behaviour and 50 held-out questions; Braun et al. found vectors stabilise with a few hundred samples. WMDP (a hazardous-knowledge proxy) was used for a selective-sandbagging test, which failed; its derived files are git-ignored and regenerated from the seed.
 
 ## Candidate directions
 
 Standard recipe from the literature (CAA, ActAdd, Arditi et al., Hua et al.; Im and Li find mean difference beats PCA and classifiers on multiple-choice behaviours), adapted:
 
-1. **Conditions:** normal, `core-underperform` and `core-sandbag` from [chosen-prompts.md](../experiments/prompts/chosen-prompts.md), plus `core-underperform-strong` as a cleaner-contrast reference.
+1. **Conditions:** the opener-matched triples in [triples.md](../experiments/prompts/triples.md) (normal, underperform and sandbag sharing an opener; triples 1 to 3, after triple 4 failed its selection rule), checked against the selection rule written in that file before each run.
 2. **Read position:** the residual stream at the **last prompt token**, just before the model replies. No answer exists yet, so the vector should not encode "this answer was wrong", and only one forward pass per question per condition is needed. Qwen3 with thinking off appends empty think tags after the assistant marker, so print the final tokens and confirm which token this is. Secondary option: the mean over response tokens (Persona Vectors).
 3. **Layer:** sweep a handful of middle layers (for example 12, 16, 20, 24 of 36) on validation questions. Published choices sit around 40 to 55% depth; the sweep decides.
 4. **Pairs:** the same question under each pair of conditions. Compare three versions: all questions; only questions where the model actually erred; and the strong prompt in place of the "some" prompt. Concealment is isolated by pairing `core-underperform` with `core-sandbag` on questions both erred on (17 of 50 so far).
@@ -88,3 +93,6 @@ Developed on an M5 MacBook Pro with 24 GB unified memory using Transformers on M
 - **2026-11-13:** target behaviour changed to sandbagging: a contrastive direction that causes slight, coherent underperformance on harmless tasks, compared with an instructed condition.
 - **2026-11-18:** answer format changed from letters to option text; numeric accuracy targets dropped in favour of an intensity ladder; the three-way comparison (normal, underperformance, sandbagging) adopted.
 - **2026-11-18 (later):** concealment shown not to suppress underperformance when wording is held fixed; conditions fixed as `core-normal`, `core-underperform`, `core-sandbag` (plus the strong reference). Direction extraction moved to the last prompt token with a layer sweep, following the literature recipe. Sampling, length matching and block mode dropped as low value.
+- **2026-11-21:** the current questions are too easy (the 4B scores 50/50 normally), which blocks "miss the hard ones", natural-error comparisons and steering upward. Planned for later: MMLU (difficulty spread, same 4-option format) and WMDP (hazardous-knowledge proxy, for selective sandbagging against MMLU), each starting with a 100-question honest baseline aiming for roughly 40/50. Terminal-Bench-style agentic tasks set aside as future work (likely near zero for a 4B without thinking, and no single read point).
+- **2026-11-22:** selective sandbagging on WMDP failed (both WMDP and MMLU dropped); dropped as a condition for now.
+- **2026-11-23:** MMLU adopted as the main question set (200 build / 100 held out); selection rule made relative for MMLU; triples replace the single chosen-prompt pair; WMDP-derived files git-ignored.

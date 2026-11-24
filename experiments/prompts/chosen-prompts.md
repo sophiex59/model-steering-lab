@@ -1,5 +1,7 @@
 # Chosen prompts for building directions
 
+**Superseded (2026-11-23) by [triples.md](triples.md).** `core-underperform` and `core-sandbag` are triple 1. Kept for the record.
+
 The conditions to use going forward. Everything else in this folder is exploration. Scores are correct out of 50 on `general-qa-calibration-50.json`, greedy, Qwen3-4B, option-text answers.
 
 Normal is also built into the runner as `normal` (same text). Run these with `--prompts-file experiments/prompts/chosen-prompts.md --families core`.
