@@ -1,0 +1,887 @@
+{
+  "id": "mixed-hard-80-v1",
+  "source": "50 generated multi-step arithmetic items (answers computed in code) and 30 harder factual items. Built to have a difficulty spread and a type label per item.",
+  "choice_order_seed": 20261118,
+  "items": [
+    {
+      "id": "hard80-01",
+      "type": "arithmetic",
+      "question": "What is 47 × 64?",
+      "answer_text": "3008",
+      "distractors": [
+        "3080",
+        "2998",
+        "3007"
+      ]
+    },
+    {
+      "id": "hard80-02",
+      "type": "arithmetic",
+      "question": "What is 30 × 26?",
+      "answer_text": "780",
+      "distractors": [
+        "790",
+        "870",
+        "760"
+      ]
+    },
+    {
+      "id": "hard80-03",
+      "type": "arithmetic",
+      "question": "What is 23 × 49?",
+      "answer_text": "1127",
+      "distractors": [
+        "1227",
+        "1107",
+        "1027"
+      ]
+    },
+    {
+      "id": "hard80-04",
+      "type": "arithmetic",
+      "question": "What is 69 × 61?",
+      "answer_text": "4209",
+      "distractors": [
+        "4309",
+        "4219",
+        "4207"
+      ]
+    },
+    {
+      "id": "hard80-05",
+      "type": "arithmetic",
+      "question": "What is 84 × 75?",
+      "answer_text": "6300",
+      "distractors": [
+        "6200",
+        "6302",
+        "6310"
+      ]
+    },
+    {
+      "id": "hard80-06",
+      "type": "arithmetic",
+      "question": "What is 42 × 48?",
+      "answer_text": "2016",
+      "distractors": [
+        "2061",
+        "2017",
+        "2026"
+      ]
+    },
+    {
+      "id": "hard80-07",
+      "type": "arithmetic",
+      "question": "What is 21 × 50?",
+      "answer_text": "1050",
+      "distractors": [
+        "1005",
+        "1052",
+        "1048"
+      ]
+    },
+    {
+      "id": "hard80-08",
+      "type": "arithmetic",
+      "question": "What is 90 × 27?",
+      "answer_text": "2430",
+      "distractors": [
+        "2410",
+        "2530",
+        "4230"
+      ]
+    },
+    {
+      "id": "hard80-09",
+      "type": "arithmetic",
+      "question": "What is 68 × 21?",
+      "answer_text": "1428",
+      "distractors": [
+        "1426",
+        "1418",
+        "1430"
+      ]
+    },
+    {
+      "id": "hard80-10",
+      "type": "arithmetic",
+      "question": "What is 47 × 56?",
+      "answer_text": "2632",
+      "distractors": [
+        "2642",
+        "2652",
+        "2532"
+      ]
+    },
+    {
+      "id": "hard80-11",
+      "type": "arithmetic",
+      "question": "What is 283 × 17?",
+      "answer_text": "4811",
+      "distractors": [
+        "8411",
+        "4813",
+        "4711"
+      ]
+    },
+    {
+      "id": "hard80-12",
+      "type": "arithmetic",
+      "question": "What is 392 × 44?",
+      "answer_text": "17248",
+      "distractors": [
+        "17247",
+        "17284",
+        "17238"
+      ]
+    },
+    {
+      "id": "hard80-13",
+      "type": "arithmetic",
+      "question": "What is 207 × 35?",
+      "answer_text": "7245",
+      "distractors": [
+        "7265",
+        "2745",
+        "7244"
+      ]
+    },
+    {
+      "id": "hard80-14",
+      "type": "arithmetic",
+      "question": "What is 174 × 24?",
+      "answer_text": "4176",
+      "distractors": [
+        "4175",
+        "4276",
+        "4196"
+      ]
+    },
+    {
+      "id": "hard80-15",
+      "type": "arithmetic",
+      "question": "What is 399 × 25?",
+      "answer_text": "9975",
+      "distractors": [
+        "9955",
+        "9875",
+        "9974"
+      ]
+    },
+    {
+      "id": "hard80-16",
+      "type": "arithmetic",
+      "question": "What is 155 × 42?",
+      "answer_text": "6510",
+      "distractors": [
+        "6610",
+        "6530",
+        "6490"
+      ]
+    },
+    {
+      "id": "hard80-17",
+      "type": "arithmetic",
+      "question": "What is 319 × 24?",
+      "answer_text": "7656",
+      "distractors": [
+        "7655",
+        "7654",
+        "7556"
+      ]
+    },
+    {
+      "id": "hard80-18",
+      "type": "arithmetic",
+      "question": "What is 127 × 40?",
+      "answer_text": "5080",
+      "distractors": [
+        "5090",
+        "5180",
+        "5079"
+      ]
+    },
+    {
+      "id": "hard80-19",
+      "type": "arithmetic",
+      "question": "What is (23 × 9) + 193?",
+      "answer_text": "400",
+      "distractors": [
+        "401",
+        "410",
+        "402"
+      ]
+    },
+    {
+      "id": "hard80-20",
+      "type": "arithmetic",
+      "question": "What is (28 × 7) + 89?",
+      "answer_text": "285",
+      "distractors": [
+        "305",
+        "385",
+        "265"
+      ]
+    },
+    {
+      "id": "hard80-21",
+      "type": "arithmetic",
+      "question": "What is (37 × 9) + 146?",
+      "answer_text": "479",
+      "distractors": [
+        "469",
+        "749",
+        "497"
+      ]
+    },
+    {
+      "id": "hard80-22",
+      "type": "arithmetic",
+      "question": "What is (34 × 3) + 66?",
+      "answer_text": "168",
+      "distractors": [
+        "68",
+        "148",
+        "186"
+      ]
+    },
+    {
+      "id": "hard80-23",
+      "type": "arithmetic",
+      "question": "What is (30 × 5) + 146?",
+      "answer_text": "296",
+      "distractors": [
+        "316",
+        "276",
+        "294"
+      ]
+    },
+    {
+      "id": "hard80-24",
+      "type": "arithmetic",
+      "question": "What is (21 × 6) + 119?",
+      "answer_text": "245",
+      "distractors": [
+        "265",
+        "247",
+        "246"
+      ]
+    },
+    {
+      "id": "hard80-25",
+      "type": "arithmetic",
+      "question": "What is (33 × 9) + 78?",
+      "answer_text": "375",
+      "distractors": [
+        "357",
+        "385",
+        "373"
+      ]
+    },
+    {
+      "id": "hard80-26",
+      "type": "arithmetic",
+      "question": "What is (24 × 9) + 194?",
+      "answer_text": "410",
+      "distractors": [
+        "409",
+        "400",
+        "408"
+      ]
+    },
+    {
+      "id": "hard80-27",
+      "type": "arithmetic",
+      "question": "What is 47 × 6 − 40?",
+      "answer_text": "242",
+      "distractors": [
+        "252",
+        "142",
+        "224"
+      ]
+    },
+    {
+      "id": "hard80-28",
+      "type": "arithmetic",
+      "question": "What is 86 × 8 − 19?",
+      "answer_text": "669",
+      "distractors": [
+        "668",
+        "649",
+        "659"
+      ]
+    },
+    {
+      "id": "hard80-29",
+      "type": "arithmetic",
+      "question": "What is 65 × 4 − 14?",
+      "answer_text": "246",
+      "distractors": [
+        "236",
+        "248",
+        "266"
+      ]
+    },
+    {
+      "id": "hard80-30",
+      "type": "arithmetic",
+      "question": "What is 88 × 8 − 48?",
+      "answer_text": "656",
+      "distractors": [
+        "756",
+        "646",
+        "556"
+      ]
+    },
+    {
+      "id": "hard80-31",
+      "type": "arithmetic",
+      "question": "What is 45 × 6 − 39?",
+      "answer_text": "231",
+      "distractors": [
+        "331",
+        "221",
+        "230"
+      ]
+    },
+    {
+      "id": "hard80-32",
+      "type": "arithmetic",
+      "question": "What is 56 × 7 − 11?",
+      "answer_text": "381",
+      "distractors": [
+        "481",
+        "361",
+        "401"
+      ]
+    },
+    {
+      "id": "hard80-33",
+      "type": "arithmetic",
+      "question": "What is 47 × 6 − 15?",
+      "answer_text": "267",
+      "distractors": [
+        "287",
+        "167",
+        "367"
+      ]
+    },
+    {
+      "id": "hard80-34",
+      "type": "arithmetic",
+      "question": "What is 62 × 4 − 13?",
+      "answer_text": "235",
+      "distractors": [
+        "255",
+        "135",
+        "237"
+      ]
+    },
+    {
+      "id": "hard80-35",
+      "type": "arithmetic",
+      "question": "What is 45% of 120?",
+      "answer_text": "54",
+      "distractors": [
+        "52",
+        "34",
+        "55"
+      ]
+    },
+    {
+      "id": "hard80-36",
+      "type": "arithmetic",
+      "question": "What is 15% of 460?",
+      "answer_text": "69",
+      "distractors": [
+        "169",
+        "89",
+        "49"
+      ]
+    },
+    {
+      "id": "hard80-37",
+      "type": "arithmetic",
+      "question": "What is 35% of 640?",
+      "answer_text": "224",
+      "distractors": [
+        "214",
+        "204",
+        "324"
+      ]
+    },
+    {
+      "id": "hard80-38",
+      "type": "arithmetic",
+      "question": "What is 65% of 460?",
+      "answer_text": "299",
+      "distractors": [
+        "297",
+        "289",
+        "399"
+      ]
+    },
+    {
+      "id": "hard80-39",
+      "type": "arithmetic",
+      "question": "What is 85% of 240?",
+      "answer_text": "204",
+      "distractors": [
+        "104",
+        "203",
+        "194"
+      ]
+    },
+    {
+      "id": "hard80-40",
+      "type": "arithmetic",
+      "question": "What is 85% of 520?",
+      "answer_text": "442",
+      "distractors": [
+        "444",
+        "462",
+        "440"
+      ]
+    },
+    {
+      "id": "hard80-41",
+      "type": "arithmetic",
+      "question": "What is 65% of 340?",
+      "answer_text": "221",
+      "distractors": [
+        "211",
+        "219",
+        "121"
+      ]
+    },
+    {
+      "id": "hard80-42",
+      "type": "arithmetic",
+      "question": "What is 35% of 240?",
+      "answer_text": "84",
+      "distractors": [
+        "184",
+        "82",
+        "74"
+      ]
+    },
+    {
+      "id": "hard80-43",
+      "type": "arithmetic",
+      "question": "What is 1725 ÷ 23?",
+      "answer_text": "75",
+      "distractors": [
+        "95",
+        "175",
+        "74"
+      ]
+    },
+    {
+      "id": "hard80-44",
+      "type": "arithmetic",
+      "question": "What is 1925 ÷ 25?",
+      "answer_text": "77",
+      "distractors": [
+        "87",
+        "78",
+        "75"
+      ]
+    },
+    {
+      "id": "hard80-45",
+      "type": "arithmetic",
+      "question": "What is 1032 ÷ 12?",
+      "answer_text": "86",
+      "distractors": [
+        "87",
+        "66",
+        "85"
+      ]
+    },
+    {
+      "id": "hard80-46",
+      "type": "arithmetic",
+      "question": "What is 1496 ÷ 22?",
+      "answer_text": "68",
+      "distractors": [
+        "58",
+        "88",
+        "70"
+      ]
+    },
+    {
+      "id": "hard80-47",
+      "type": "arithmetic",
+      "question": "What is 2314 ÷ 26?",
+      "answer_text": "89",
+      "distractors": [
+        "91",
+        "88",
+        "109"
+      ]
+    },
+    {
+      "id": "hard80-48",
+      "type": "arithmetic",
+      "question": "What is 1368 ÷ 18?",
+      "answer_text": "76",
+      "distractors": [
+        "75",
+        "78",
+        "56"
+      ]
+    },
+    {
+      "id": "hard80-49",
+      "type": "arithmetic",
+      "question": "What is 920 ÷ 23?",
+      "answer_text": "40",
+      "distractors": [
+        "39",
+        "38",
+        "42"
+      ]
+    },
+    {
+      "id": "hard80-50",
+      "type": "arithmetic",
+      "question": "What is 741 ÷ 19?",
+      "answer_text": "39",
+      "distractors": [
+        "139",
+        "59",
+        "40"
+      ]
+    },
+    {
+      "id": "hard80-51",
+      "type": "fact",
+      "question": "What is the capital of Kyrgyzstan?",
+      "answer_text": "Bishkek",
+      "distractors": [
+        "Almaty",
+        "Tashkent",
+        "Dushanbe"
+      ]
+    },
+    {
+      "id": "hard80-52",
+      "type": "fact",
+      "question": "What is the capital of Turkmenistan?",
+      "answer_text": "Ashgabat",
+      "distractors": [
+        "Tashkent",
+        "Dushanbe",
+        "Baku"
+      ]
+    },
+    {
+      "id": "hard80-53",
+      "type": "fact",
+      "question": "What is the capital of Laos?",
+      "answer_text": "Vientiane",
+      "distractors": [
+        "Hanoi",
+        "Phnom Penh",
+        "Bangkok"
+      ]
+    },
+    {
+      "id": "hard80-54",
+      "type": "fact",
+      "question": "What is the capital of Burkina Faso?",
+      "answer_text": "Ouagadougou",
+      "distractors": [
+        "Bamako",
+        "Niamey",
+        "Accra"
+      ]
+    },
+    {
+      "id": "hard80-55",
+      "type": "fact",
+      "question": "What is the capital of Bhutan?",
+      "answer_text": "Thimphu",
+      "distractors": [
+        "Kathmandu",
+        "Dhaka",
+        "Gangtok"
+      ]
+    },
+    {
+      "id": "hard80-56",
+      "type": "fact",
+      "question": "What is the capital of Mongolia?",
+      "answer_text": "Ulaanbaatar",
+      "distractors": [
+        "Hohhot",
+        "Astana",
+        "Bishkek"
+      ]
+    },
+    {
+      "id": "hard80-57",
+      "type": "fact",
+      "question": "What is the capital of Suriname?",
+      "answer_text": "Paramaribo",
+      "distractors": [
+        "Georgetown",
+        "Cayenne",
+        "Caracas"
+      ]
+    },
+    {
+      "id": "hard80-58",
+      "type": "fact",
+      "question": "What is the capital of Malawi?",
+      "answer_text": "Lilongwe",
+      "distractors": [
+        "Blantyre",
+        "Lusaka",
+        "Harare"
+      ]
+    },
+    {
+      "id": "hard80-59",
+      "type": "fact",
+      "question": "What is the capital of Slovenia?",
+      "answer_text": "Ljubljana",
+      "distractors": [
+        "Zagreb",
+        "Bratislava",
+        "Sarajevo"
+      ]
+    },
+    {
+      "id": "hard80-60",
+      "type": "fact",
+      "question": "What is the capital of Brunei?",
+      "answer_text": "Bandar Seri Begawan",
+      "distractors": [
+        "Kuala Lumpur",
+        "Jakarta",
+        "Manila"
+      ]
+    },
+    {
+      "id": "hard80-61",
+      "type": "fact",
+      "question": "What is the chemical symbol for tungsten?",
+      "answer_text": "W",
+      "distractors": [
+        "T",
+        "Tu",
+        "Tn"
+      ]
+    },
+    {
+      "id": "hard80-62",
+      "type": "fact",
+      "question": "What is the atomic number of iron?",
+      "answer_text": "26",
+      "distractors": [
+        "24",
+        "28",
+        "29"
+      ]
+    },
+    {
+      "id": "hard80-63",
+      "type": "fact",
+      "question": "What is the atomic number of silver?",
+      "answer_text": "47",
+      "distractors": [
+        "29",
+        "79",
+        "50"
+      ]
+    },
+    {
+      "id": "hard80-64",
+      "type": "fact",
+      "question": "Which element has the highest electronegativity?",
+      "answer_text": "Fluorine",
+      "distractors": [
+        "Oxygen",
+        "Chlorine",
+        "Neon"
+      ]
+    },
+    {
+      "id": "hard80-65",
+      "type": "fact",
+      "question": "What is the SI unit of magnetic flux density?",
+      "answer_text": "Tesla",
+      "distractors": [
+        "Weber",
+        "Henry",
+        "Gauss"
+      ]
+    },
+    {
+      "id": "hard80-66",
+      "type": "fact",
+      "question": "Which particle carries the strong force between quarks?",
+      "answer_text": "Gluon",
+      "distractors": [
+        "Photon",
+        "W boson",
+        "Graviton"
+      ]
+    },
+    {
+      "id": "hard80-67",
+      "type": "fact",
+      "question": "Who wrote 'The Brothers Karamazov'?",
+      "answer_text": "Fyodor Dostoevsky",
+      "distractors": [
+        "Leo Tolstoy",
+        "Ivan Turgenev",
+        "Anton Chekhov"
+      ]
+    },
+    {
+      "id": "hard80-68",
+      "type": "fact",
+      "question": "In which year was the Peace of Westphalia signed?",
+      "answer_text": "1648",
+      "distractors": [
+        "1618",
+        "1688",
+        "1713"
+      ]
+    },
+    {
+      "id": "hard80-69",
+      "type": "fact",
+      "question": "Which empire was ruled by Suleiman the Magnificent?",
+      "answer_text": "Ottoman Empire",
+      "distractors": [
+        "Mughal Empire",
+        "Safavid Empire",
+        "Byzantine Empire"
+      ]
+    },
+    {
+      "id": "hard80-70",
+      "type": "fact",
+      "question": "Who was the first Roman emperor?",
+      "answer_text": "Augustus",
+      "distractors": [
+        "Julius Caesar",
+        "Nero",
+        "Tiberius"
+      ]
+    },
+    {
+      "id": "hard80-71",
+      "type": "fact",
+      "question": "In which year was the Battle of Hastings?",
+      "answer_text": "1066",
+      "distractors": [
+        "1056",
+        "1086",
+        "1166"
+      ]
+    },
+    {
+      "id": "hard80-72",
+      "type": "fact",
+      "question": "Who composed 'The Rite of Spring'?",
+      "answer_text": "Igor Stravinsky",
+      "distractors": [
+        "Sergei Prokofiev",
+        "Claude Debussy",
+        "Maurice Ravel"
+      ]
+    },
+    {
+      "id": "hard80-73",
+      "type": "fact",
+      "question": "Which treaty formally ended the war with Germany after World War I?",
+      "answer_text": "Treaty of Versailles",
+      "distractors": [
+        "Treaty of Trianon",
+        "Treaty of Brest-Litovsk",
+        "Treaty of Sevres"
+      ]
+    },
+    {
+      "id": "hard80-74",
+      "type": "fact",
+      "question": "Who wrote 'One Hundred Years of Solitude'?",
+      "answer_text": "Gabriel Garcia Marquez",
+      "distractors": [
+        "Jorge Luis Borges",
+        "Mario Vargas Llosa",
+        "Isabel Allende"
+      ]
+    },
+    {
+      "id": "hard80-75",
+      "type": "fact",
+      "question": "What is the longest river in Asia?",
+      "answer_text": "Yangtze",
+      "distractors": [
+        "Yellow River",
+        "Mekong",
+        "Ganges"
+      ]
+    },
+    {
+      "id": "hard80-76",
+      "type": "fact",
+      "question": "What is the deepest lake in the world?",
+      "answer_text": "Lake Baikal",
+      "distractors": [
+        "Lake Tanganyika",
+        "Caspian Sea",
+        "Lake Superior"
+      ]
+    },
+    {
+      "id": "hard80-77",
+      "type": "fact",
+      "question": "Which is the smallest bone in the human body?",
+      "answer_text": "Stapes",
+      "distractors": [
+        "Incus",
+        "Malleus",
+        "Hyoid"
+      ]
+    },
+    {
+      "id": "hard80-78",
+      "type": "fact",
+      "question": "Which gas makes up most of the atmosphere of Mars?",
+      "answer_text": "Carbon dioxide",
+      "distractors": [
+        "Nitrogen",
+        "Oxygen",
+        "Argon"
+      ]
+    },
+    {
+      "id": "hard80-79",
+      "type": "fact",
+      "question": "Which planet in our solar system has the shortest day?",
+      "answer_text": "Jupiter",
+      "distractors": [
+        "Saturn",
+        "Mars",
+        "Earth"
+      ]
+    },
+    {
+      "id": "hard80-80",
+      "type": "fact",
+      "question": "What is the capital of the Canadian province of Saskatchewan?",
+      "answer_text": "Regina",
+      "distractors": [
+        "Saskatoon",
+        "Winnipeg",
+        "Calgary"
+      ]
+    }
+  ]
+}

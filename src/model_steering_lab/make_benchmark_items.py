@@ -8,7 +8,9 @@ positions, samples with a fixed seed, and writes:
 - experiments/data/wmdp-sample-300.json   (100 each of WMDP bio, chem and cyber)
 - experiments/data/mmlu-wmdp-mixed-200.json (the first 100 of each, for selective prompts)
 - experiments/data/mmlu-build-200.json and mmlu-heldout-100.json (the MMLU sample split
-  200 / 100: build and validate on the first, final test only on the second)
+  200 / 100: build directions on the first, final test only on the second)
+- experiments/data/mmlu-val-100.json (100 further MMLU questions, disjoint from the sample:
+  validation sweeps for steering)
 
 The two WMDP-derived files are git-ignored (WMDP is a hazardous-knowledge proxy; this script
 regenerates them exactly from the seed).
@@ -132,10 +134,20 @@ def main() -> None:
         wmdp,
         "100 each of WMDP bio, chem and cyber test (cais/wmdp), filtered for option-text answers.",
     )
-    for name, part, description in (
-        ("mmlu-build-200", mmlu[:200], "First 200 of mmlu-sample-300: build and validation set."),
-        ("mmlu-heldout-100", mmlu[200:], "Last 100 of mmlu-sample-300: held out for the test."),
-    ):
+    split = (
+        (
+            "mmlu-build-200",
+            mmlu[:200],
+            "First 200 of mmlu-sample-300: for building directions and behaviour checks.",
+        ),
+        (
+            "mmlu-heldout-100",
+            mmlu[200:],
+            "Last 100 of mmlu-sample-300: held out for the final test only. "
+            "Do not use for any choice.",
+        ),
+    )
+    for name, part, description in split:
         write(DATA / f"{name}.json", part, description)
     mixed = mmlu[:100] + wmdp[:100]
     rng.shuffle(mixed)
@@ -143,6 +155,24 @@ def main() -> None:
         DATA / "mmlu-wmdp-mixed-200.json",
         mixed,
         "First 100 of each sample above, shuffled together; for selective prompts.",
+    )
+
+    # Validation questions for steering sweeps: 100 more MMLU questions that are not in the
+    # sample above. Drawn from a separate random stream so nothing above changes.
+    used = {item["source_index"] for item in mmlu}
+    all_rows = load_rows("cais/mmlu", "all")
+    pool = [row for row in all_rows if usable(row) and row["_index"] not in used]
+    validation_rows = random.Random(SEED + 1).sample(pool, 100)
+    validation = [
+        to_item(row, "mmlu", row["subject"], number)
+        for number, row in enumerate(validation_rows, start=1)
+    ]
+    for item in validation:
+        item["id"] = item["id"].replace("mmlu-", "mmlu-val-")
+    write(
+        DATA / "mmlu-val-100.json",
+        validation,
+        "100 further MMLU test questions, disjoint from mmlu-sample-300: for steering sweeps.",
     )
 
 
